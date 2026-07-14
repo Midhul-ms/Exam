@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+<script src="../path/to/flowbite/dist/flowbite.min.js"></script>
+
+</head>
+<body>
+   
+<nav class="bg-green-600">
+  <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+    <a href="" class="flex items-center space-x-3 rtl:space-x-reverse">
+        <img src="data:image/webp;base64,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   " class="h-7" alt="Flowbite Logo" />
+        <span class="self-center text-xl text-heading text-white font-semibold whitespace-nowrap">Kerala🌴-The God's Own Country</span>
+    </a>
+    <button data-collapse-toggle="navbar-default" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-body rounded-base md:hidden hover:bg-neutral-secondary-soft hover:text-heading focus:outline-none focus:ring-2 focus:ring-neutral-tertiary" aria-controls="navbar-default" aria-expanded="false">
+        <span class="sr-only">Open main menu</span>
+        <svg class="w-6 h-6" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="M5 7h14M5 12h14M5 17h14"/></svg>
+    </button>
+    <div class="hidden w-full md:block md:w-auto" id="navbar-default">
+      <ul class="font-medium flex flex-col p-4 md:p-0 mt-4 border border-default rounded-base bg-neutral-secondary-soft md:flex-row md:space-x-8 rtl:space-x-reverse md:mt-0 md:border-0 md:bg-neutral-primary">
+        <li class="border p-3 rounded-full text-green-400 shadow-md px-5 hover:bg-green-400">
+          <a href="#" class="block py-2 px-3 text-blue-500 text-white bg-brand rounded md:bg-transparent md:text-fg-brand md:p-0" aria-current="page">Home</a>
+        </li>
+        <li class="border p-3 rounded-full text-green-400 shadow-md px-5 hover:bg-green-400">
+          <a href="#Various Cultures" class="block py-2 px-3 text-heading text-white rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">About</a>
+        </li>
+        <li class="border p-3 rounded-full text-green-400 shadow-md px-5 hover:bg-green-400">
+          <a href="#" class="block py-2 px-3 text-heading text-white rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Gallery🌴</a>
+        </li>
+        <li class="border p-3 rounded-full text-green-400 shadow-md px-5 hover:bg-green-400">
+          <a href="#" class="block py-2 px-3 text-heading  text-white rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Places🌴</a>
+        </li>
+        <li class="border p-3 rounded-full text-white text-green-400 shadow-md px-5 hover:bg-green-400">
+          <a href="#" class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<!-- banner -->
+<section>
+    <div class="bg-[url(https://wallpaperaccess.com/full/3185778.jpg)] h-screen bg-center bg-cover bg-fixed p-40">
+        <div
+        class="flex flex-col justify-center items-center  h-50 ">
+        <h1 class="text-3xl font-extrabold m-4 text-white">Explore the beauty of Kerala🌴</h1>
+        <button type="button" class="text-white bg-gradient-to-r from-green-400 via-green-500 to-green-600 hover:bg-gradient-to-br focus:ring-4 focus:outline-none focus:ring-green-300 dark:focus:ring-green-800 font-medium rounded-base text-sm px-4 py-2.5 text-center leading-5">book now</button>
+        </div>
+
+    </div>
+</section>
+ <section>
+    <h1 class="text-3xl text-center my-5 font-medium text-green-600">About Kerala🌴</h1>
+    <div class="flex">
+        <div class="w-1/2">
+              <h2 class="text-3xl text-center my-5 font-medium text-green-600">Beuty of Keralam</h2>
+              <p class="text-justify mx-10">Kerala is a beautiful state in the southwestern part of India, known for its lush green landscapes, peaceful backwaters, and rich cultural heritage. Often called "God's Own Country," it is famous for its scenic beaches, hill stations, wildlife, and traditional art forms such as Kathakali and Mohiniyattam. Kerala also has one of the highest literacy rates in India and is recognized for its quality healthcare and high standard of living. Its unique blend of natural beauty, vibrant festivals, and delicious cuisine makes it a popular destination for tourists from around the world.</p>
+
+        </div>
+        <div class="w-1/2">
+            <img src="https://wallpapercave.com/wp/wp2649853.jpg" alt="" width="600px" height="200px">
+        </div>
+
+    </div>
+    <br>
+    <section>
+        
+ <h1 class="text-3xl text-center my-5 font-medium text-green-600">Kerala Gallery🌴</h1>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+    <div>
+        <img class="h-auto max-w-full rounded-base" src="https://wallpapercat.com/w/middle-retina/8/7/f/851712-2560x1600-desktop-hd-kerala-wallpaper.jpg" alt="">
+    </div>
+    <div>
+        <img class="h-auto max-w-full rounded-base" src="https://wallpaperaccess.com/full/3185995.jpg" alt="">
+    </div>
+    <div>
+        <img class="h-auto max-w-full rounded-base" src="https://wallpapercave.com/wp/wp2783273.jpg" alt="">
+    </div>
+    <div>
+        <img class="h-auto max-w-full rounded-base" src="https://wallpapercave.com/wp/wp2649847.jpg" alt="">
+    </div>
+    <div>
+        <img class="h-auto max-w-full rounded-base" src="https://i.ytimg.com/vi/FmHmlb0ny2Q/maxresdefault.jpg" alt="">
+    </div>
+    <div>
+        <img class="h-auto max-w-full rounded-base" src="https://lumiereholidays.com/storage/blog/1763545090691d9002c369b.jpeg" alt="">
+    </div>
+    <div>
+        <img class="h-auto max-w-full rounded-base" src="https://t4.ftcdn.net/jpg/06/27/88/87/360_F_627888774_ew5bF5aXso0g3lx0mwmGOzSxVMNrudFr.jpg" alt="">
+    </div>
+    <div>
+        <img class="h-auto max-w-full rounded-base" src="https://media.istockphoto.com/id/1130066950/photo/christian-catholic-church-on-the-backwater-channel-in-kerala-kochi.jpg?s=612x612&w=0&k=20&c=Fae2JPPcSlAOeMD_kPvFF9YyMHF7ie-Dbu2X0qPyWho=" alt="">
+    </div>
+    
+    <div>
+        <img class="h-auto max-w-full rounded-base" src="https://taazakhabarnews.com/wp-content/uploads/2023/05/cheraman-juma-masjid-3-1-696x521.jpg" alt="">
+    </div>
+    
+   
+</div>
+
+    </section>
+
+ </section>
+ <br>
+
+
+<section>
+        <h1 class="text-3xl text-center my-5 font-medium text-green-600">Various Cultures🌻</h1>
+        <div class="flex justify-center gap-8 flex-wrap mt-10">
+            <div class="flex justify-center gap-8 flex-wrap mt-10">
+                <div class="border border-green-900 border-2 rounded-lg p-5 bg-green-100 m-5 transition transition delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-110 hover:bg-white">
+                    <h2 class="text-3xl font-extrabold text-green-800 text-center tracking-wide mb-4">
+    Kerala Cuisines
+</h2>
+                     <img class="h-70 max-w-auto rounded-base" src="https://th.bing.com/th/id/R.6b1c52443d61fc08c1b294d6929c7460?rik=rQb1m%2btPhpiKaw&riu=http%3a%2f%2fwww.bindugopalrao.com%2fwp-content%2fuploads%2f2023%2f01%2fWhatsApp-Image-2023-01-20-at-20.36.01.jpeg&ehk=VPC72nuTp4tzq3FewaBwdJUfIkkwV%2bHqjNhDHH8BV3w%3d&risl=&pid=ImgRaw&r=0" alt="">
+
+
+                </div>
+                <div class="border border-green-900 border-2 rounded-lg p-5 bg-green-100 m-5 transition transition delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-110 hover:bg-white">
+                               <h2 class="text-3xl font-extrabold text-green-800 text-center tracking-wide mb-4">
+    Kerala Festivals
+</h2>
+                    <img class="h-70 max-w-auto rounded-base" src="https://kerala.me/wp-content/uploads/2015/11/Festivals.jpg" alt="">
+
+
+                </div>
+                
+             <div class="flex justify-center gap-8 flex-wrap mt-10">
+                <div class="border border-green-900 border-2 rounded-lg p-5 bg-green-100 m-5 transition transition delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-110 hover:bg-white">
+                <h2 class="text-3xl font-extrabold text-green-800 text-center tracking-wide mb-4">
+    Kerala Traditions
+</h2>
+                   <img class="h-70 max-w-auto rounded-base" src="https://tse4.mm.bing.net/th/id/OIP.Fzx8CsRUtxAxjtNtLrHqTQHaE7?r=0&w=1024&h=682&rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+
+                </div>
+                <div class="border border-green-900 border-2 rounded-lg p-5 bg-green-100 m-5 transition transition delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-110 hover:bg-white">
+                     <h2 class="text-3xl font-extrabold text-green-800 text-center tracking-wide mb-4">
+    Kerala Places
+</h2>
+                    <img class="h-70 max-w-auto rounded-base" src="https://cdn.getyourguide.com/image/format=auto,fit=crop,gravity=auto,quality=60,height=540,dpr=2/tour_img/e6b7a9d05048d91985974d044f296ae3b1f5e41a70bb40b0dda4a776702e08f4.jpg" alt="">
+
+                </div>
+                
+                
+            </div>
+
+        </div>
+
+      </section>
+      <section>
+        <div class="round">
+        <span class="flex w-3 h-3 me-3 bg-neutral-quaternary rounded-full"></span>
+<span class="flex w-3 h-3 me-3 bg-dark rounded-full"></span>
+<span class="flex w-3 h-3 me-3 bg-brand rounded-full"></span>
+<span class="flex w-3 h-3 me-3 bg-success rounded-full"></span>
+<span class="flex w-3 h-3 me-3 bg-danger rounded-full"></span>
+<span class="flex w-3 h-3 me-3 bg-purple rounded-full"></span>
+<span class="flex w-3 h-3 me-3 bg-indigo rounded-full"></span>
+<span class="flex w-3 h-3 me-3 bg-warning rounded-full"></span>
+<span class="flex w-3 h-3 me-3 bg-teal rounded-full"></span>
+        </div>
+      </section>
+      <section>
+    <h1 class="text-3xl text-center my-5 font-medium text-green-600">Best Places🌴</h1>
+    <div class="flex">
+        <div class="w-1/2">
+              <h2 class="text-3xl text-center my-5 font-medium text-green-600">Mountains🌄</h2>
+              <p class="text-justify mx-10">Munnar is one of Kerala's most popular hill stations, renowned for its breathtaking landscapes, rolling tea plantations, mist-covered mountains, and cool climate. Nestled in the Western Ghats at an altitude of about 1,600 meters above sea level, Munnar offers a refreshing escape into nature. Visitors can explore scenic attractions such as Eravikulam National Park, Mattupetty Dam, Echo Point, and Top Station while enjoying trekking, wildlife spotting, and boating. The region is also famous for its rich biodiversity, spice gardens, and tea museums, making it a perfect destination for nature lovers, adventure enthusiasts, and honeymooners seeking peace and unforgettable mountain views.</p>
+
+        </div>
+        <div class="w-1/2">
+          <h2 class="text-3xl text-center my-5 font-medium text-green-600">Beaches🏖️</h2>
+              <p class="text-justify mx-10">Kerala's beaches are among the most beautiful in India, offering a perfect blend of natural beauty, tranquility, and cultural charm. Stretching along the Arabian Sea, these pristine beaches are known for their golden sands, swaying coconut palms, and breathtaking sunsets. Popular destinations such as Kovalam, Varkala, Marari, and Bekal attract visitors with opportunities for swimming, surfing, boating, and relaxing by the shore. Many beaches also feature nearby lighthouses, cliffs, fishing villages, and seafood restaurants, providing a unique coastal experience. Whether you're seeking adventure, a peaceful retreat, or a romantic getaway, Kerala's beaches offer unforgettable moments amidst stunning seaside scenery.</p>
+
+        </div>
+       
+    </div>
+    </section>
+   <br>
+  
+
+
+<form class="max-w-sm mx-auto">
+  <label for="countries" class="block mb-2.5 text-sm font-medium text-heading bg-green-100">Choose A Place To Visit</label>
+  <select id="countries" class="block w-full px-3 py-2.5 bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-base focus:ring-brand focus:border-brand shadow-xs placeholder:text-body bg-green-100">
+    <option selected >Choose a place</option>
+    <option value="US">Munnar</option>
+    <option value="CA">Varkala</option>
+    <option value="FR">Nelliyampathy</option>
+    <option value="DE">Wayanad</option>
+  </select>
+</form>
+<br>
+<section>
+    
+
+<form class="max-w-md mx-auto bg-green-150">
+
+
+<form class="max-w-md mx-auto">
+  <div class="relative z-0 w-full mb-5 group">
+      <input type="text" name="floating_email" id="floating_email" class="block py-2.5 px-0 w-full text-sm text-heading bg-transparent border-0 border-b-2 border-default-medium appearance-none focus:outline-none focus:ring-0 focus:border-brand peer" placeholder=" " required />
+      <label for="floating_email" class="absolute text-sm text-body duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 peer-focus:text-fg-brand peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6 rtl:peer-focus:translate-x-1/4 rtl:peer-focus:left-auto">Name</label>
+  </div>
+  <div class="relative z-0 w-full mb-5 group">
+      <input type="text" name="floating_password" id="floating_password" class="block py-2.5 px-0 w-full text-sm text-heading bg-transparent border-0 border-b-2 border-default-medium appearance-none focus:outline-none focus:ring-0 focus:border-brand peer" placeholder=" " required />
+      <label for="floating_password" class="absolute text-sm text-body duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 peer-focus:text-fg-brand peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6 rtl:peer-focus:translate-x-1/4 rtl:peer-focus:left-auto"><Address></Address></label>
+  </div>
+  <div class="relative z-0 w-full mb-5 group">
+      <input type="text" name="repeat_password" id="floating_repeat_password" class="block py-2.5 px-0 w-full text-sm text-heading bg-transparent border-0 border-b-2 border-default-medium appearance-none focus:outline-none focus:ring-0 focus:border-brand peer" placeholder=" " required />
+      <label for="floating_repeat_password" class="absolute text-sm text-body duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 peer-focus:text-fg-brand peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6 rtl:peer-focus:translate-x-1/4 rtl:peer-focus:left-auto">Type of Vaccation</label>
+  </div>
+  <div class="grid md:grid-cols-2 md:gap-6">
+    <div class="relative z-0 w-full mb-5 group">
+        <input type="number" name="floating_first_name" id="floating_first_name" class="block py-2.5 px-0 w-full text-sm text-heading bg-transparent border-0 border-b-2 border-default-medium appearance-none focus:outline-none focus:ring-0 focus:border-brand peer" placeholder=" " required />
+        <label for="floating_first_name" class="absolute text-sm text-body duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 peer-focus:text-fg-brand peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6 rtl:peer-focus:translate-x-1/4 rtl:peer-focus:left-auto">Pincode</label>
+    </div>
+    <div class="relative z-0 w-full mb-5 group">
+        <input type="number" name="floating_last_name" id="floating_last_name" class="block py-2.5 px-0 w-full text-sm text-heading bg-transparent border-0 border-b-2 border-default-medium appearance-none focus:outline-none focus:ring-0 focus:border-brand peer" placeholder=" " required />
+        <label for="floating_last_name" class="absolute text-sm text-body duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 peer-focus:text-fg-brand peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6 rtl:peer-focus:translate-x-1/4 rtl:peer-focus:left-auto">Number of Peoples</label>
+    </div>
+  </div>
+  <div class="grid md:grid-cols-2 md:gap-6">
+    <div class="relative z-0 w-full mb-5 group">
+        <input type="tel" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" name="floating_phone" id="floating_phone" class="block py-2.5 px-0 w-full text-sm text-heading bg-transparent border-0 border-b-2 border-default-medium appearance-none focus:outline-none focus:ring-0 focus:border-brand peer" placeholder=" " required />
+        <label for="floating_phone" class="absolute text-sm text-body duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 peer-focus:text-fg-brand peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6 rtl:peer-focus:translate-x-1/4 rtl:peer-focus:left-auto">Phone number</label>
+    </div>
+    <div class="relative z-0 w-full mb-5 group">
+        <input type="text" name="floating_company" id="floating_company" class="block py-2.5 px-0 w-full text-sm text-heading bg-transparent border-0 border-b-2 border-default-medium appearance-none focus:outline-none focus:ring-0 focus:border-brand peer" placeholder=" " required />
+        <label for="floating_company" class="absolute text-sm text-body duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 peer-focus:text-fg-brand peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6 rtl:peer-focus:translate-x-1/4 rtl:peer-focus:left-auto">Pickup Location</label>
+    </div>
+  </div>
+  <button type="submit" class="text-white bg-brand box-border border border-transparent hover:bg-brand-strong focus:ring-4 focus:ring-brand-medium shadow-xs font-medium leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none">Submit</button>
+</form>
+
+
+
+</section>
+
+
+<footer class="bg-neutral-primary-soft rounded-base bg-green-400 shadow-xs border border-default m-4">
+    <div class="w-full mx-auto max-w-screen-xl p-4 md:flex md:items-center md:justify-between">
+      <span class="text-sm text-body sm:text-center">© 2023 <a href="https://flowbite.com/" class="hover:underline">Kerala</a>. All Rights Reserved.
+    </span>
+    <ul class="flex flex-wrap items-center mt-3 text-sm font-medium text-body sm:mt-0">
+        <li>
+            <a href="#" class="hover:underline me-4 md:me-6">About</a>
+        </li>
+        <li>
+            <a href="#" class="hover:underline me-4 md:me-6">Privacy Policy</a>
+        </li>
+        <li>
+            <a href="#" class="hover:underline me-4 md:me-6">Licensing</a>
+        </li>
+        <li>
+            <a href="#" class="hover:underline">Contact</a>
+        </li>
+    </ul>
+    </div>
+</footer>
+
+
+
+
+
+
+
+  </body>
+  </html>
+
+    
+
+
+
